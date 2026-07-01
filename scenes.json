@@ -1,0 +1,22 @@
+[
+  {
+    "name": "scene0_atelier_exterieur",
+    "image_prompt": "Wide establishing shot of a small Polynesian flower shop (fare) storefront in Tahiti, wooden sign reading 'Fare Tuihei' hand-painted, fresh flower crowns and bouquets displayed at the entrance, tropical plants around, warm golden hour sunlight, photorealistic, inviting artisanal atmosphere, vertical composition",
+    "video_prompt": "Slow gentle push-in on the shop storefront, tropical leaves swaying softly in the breeze, warm golden light, welcoming and authentic mood, no camera shake"
+  },
+  {
+    "name": "scene1_mains_tressage",
+    "image_prompt": "Extreme close-up of a Tahitian woman's hands skillfully weaving a traditional flower crown (couronne de fleurs) with fresh white tiare tahiti flowers and tropical green leaves, warm golden hour sunlight, wooden table scattered with loose petals, shallow depth of field, photorealistic, warm intimate artisanal atmosphere, soft natural light, vertical composition",
+    "video_prompt": "Camera slowly pushes in as the hands gently continue weaving fresh tiare flowers into the crown, petals softly trembling in a light breeze, warm golden light, intimate handcrafted mood, subtle natural motion, no camera shake"
+  },
+  {
+    "name": "scene2_bouquet_finition",
+    "image_prompt": "Close-up of hands arranging a vibrant tropical bouquet with hibiscus, tiare tahiti, and monstera leaves, tying it with a natural raffia string, warm wooden workshop background softly blurred, golden afternoon light, photorealistic, artisanal florist craftsmanship, vertical composition",
+    "video_prompt": "Gentle handheld-style camera drift as hands finish tying the raffia string around the tropical bouquet, flowers softly swaying, warm cinematic light, calm and authentic artisanal mood"
+  },
+  {
+    "name": "scene3_couronne_finale",
+    "image_prompt": "A finished traditional Tahitian flower crown resting on a rustic wooden table next to a handwritten wooden sign, fresh flowers surrounding it, soft warm sunlight through tropical foliage, shallow depth of field, cozy artisanal fare polynesian atmosphere, photorealistic, vertical composition, elegant and warm",
+    "video_prompt": "Slow gentle push-in on the finished flower crown, soft warm light shifting subtly, petals barely moving in the breeze, calm and inviting mood, cinematic finish"
+  }
+]
